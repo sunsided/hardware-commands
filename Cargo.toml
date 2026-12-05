@@ -10,6 +10,9 @@ license = "EUPL-1.2 OR MIT OR Apache-2.0"
 repository = "https://github.com/sunsided/hardware-commands"
 edition = "2024"
 rust-version = "1.85"
+# Only what the crate needs: CI, docs and tooling changes then do not count as releasable
+# changes of the package.
+include = ["/src", "/README.md", "/CHANGELOG.md", "/LICENSE-*", "/LICENSES"]
 
 [dependencies]
 hardware-registers = { version = "0.5.0", default-features = false }
