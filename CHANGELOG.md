@@ -5,6 +5,12 @@ This project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Crate keywords now describe the crate (`embedded`, `no-std`, `driver`,
+  `commands`, `opcode`) in place of the crate names `hardware-registers`
+  and `embedded-hal`.
+
 ## [0.1.0](https://github.com/sunsided/hardware-commands/releases/tag/v0.1.0) - 2026-12-05
 
 ### Added
