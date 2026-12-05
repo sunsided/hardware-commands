@@ -2,7 +2,7 @@
 name = "hardware-commands"
 description = "Traits for chips that take commands (opcode and parameters) instead of exposing registers"
 categories = ["embedded", "hardware-support", "no-std"]
-keywords = ["commands", "hardware-registers", "embedded-hal", "no-std"]
+keywords = ["embedded", "no-std", "driver", "commands", "opcode"]
 readme = "README.md"
 version = "0.1.0"
 authors = ["Markus Mayer <widemeadows@gmail.com>"]
